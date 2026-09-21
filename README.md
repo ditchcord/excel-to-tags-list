@@ -1,6 +1,6 @@
 # excel-to-tags-list
 
-### a
+### take columns in an excel list with each tag, then for each row condense tags into comma separated values but only a singular comma between each tag with no leading or trailing commas
 
 ## Quick start
 1. Install Python 3.10 or newer

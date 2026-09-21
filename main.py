@@ -32,15 +32,13 @@ def main():
     for line in lines:
         strippedLines: str = line.strip()
         tagsList.append(strippedLines.split('\t'))
-    print(tagsList)
 
     # export to new file
     dateTimeNow = datetime.today().strftime('%Y-%m-%d %H:%M:%S')
 
-    with open(f'private/{dateTimeNow}', 'w') as file:
+    with open(f'private/{dateTimeNow}.txt', 'w') as file:
             csvWriter = csv.writer(file,delimiter=',')
             csvWriter.writerows(tagsList)
-
 
 if __name__ == "__main__":
     main()

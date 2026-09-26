@@ -30,8 +30,9 @@ def main():
     # turn the lines into 2d list of tags
     tagsList: list[list[str]] = []
     for line in lines:
-        strippedLines: str = line.strip()
-        tagsList.append(strippedLines.split('\t'))
+        line = line.strip()
+        line = line.replace('\t\t','\t')
+        tagsList.append(line.split('\t'))
 
     # export to new file
     dateTimeNow = datetime.today().strftime('%Y-%m-%d %H:%M:%S')
